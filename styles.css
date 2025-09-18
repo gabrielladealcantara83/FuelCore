@@ -1,0 +1,501 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #000000;
+  color: white;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  background-color: #1c1c1c;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #e50914; 
+  width: 300px;
+}
+
+h2 {
+  color: #e50914;
+  text-align: left;
+  margin-bottom: 1rem;
+  font-size: 50px;}
+
+label {
+  margin-top: 10px;
+  display: block;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: #2b2b2b;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+
+button, a {
+  margin-top: 20px;
+  padding: 1px;
+  background-color: #e50914;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff1a1a;
+}
+
+.link-login {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.link-login a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Estilo home.php */
+.page {
+  display: flex;
+  height: 200vh;
+}
+
+nav {
+  width: 220px;
+  background-color: #1c1c1c;
+  padding: 2rem 1rem;
+  border-right: 2px solid #e50914;
+}
+
+nav a {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  background-color: #2b2b2b;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #e50914;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.produtos {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.produto {
+  background-color: #1c1c1c;
+  border: 1px solid #e50914;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  width: 300px;
+}
+
+.produto img {
+  width: 300px;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 15px #e50914
+}
+
+.produto h4 {
+  color: #e50914;
+  margin: 1rem 0;
+  width: 60px;
+}
+
+.info-produto h3 {
+  color: #e50914;
+  margin: 0 0 0.5rem 0;
+}
+
+.info-produto .preco {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.info-produto .avaliacao {
+  color: gold;
+}
+
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Cabeçalho fixo do carrinho */
+.header-carrinho {
+  position: fixed;
+  top: 0;
+  background-color: #a73737;
+  padding: 15px 826px;
+  border-bottom: 0.1px solid #000000;
+  text-align: left ;
+  z-index: 10;
+}
+
+.header-carrinho h1 {
+  margin: 1px;
+  font-size: 2rem;
+  color: #ffffff;
+  font-weight: lighter;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
+}
+
+/* Layout principal */
+.main-carrinho {
+  padding: 50px;
+}
+
+.vazio {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+}
+
+.carrinho-itens {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 100px;
+}
+
+.item-carrinho {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #a73737;
+}
+
+.item-carrinho .info h3 {
+  margin-bottom: 10px;
+}
+
+.btn-remover {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-remover:hover {
+  background-color: #c0392b;
+}
+
+.total {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* Botões */
+.botoes-carrinho {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-carrinho {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-carrinho.verde {
+  background-color: #E64900;
+}
+.btn-carrinho.verde:hover {
+  background-color: #BB3B00;
+}
+
+.btn-carrinho.azul {
+  background-color: #a9b2b8;
+}
+.btn-carrinho.azul:hover {
+  background-color: #ffffff;
+}
+
+.btn-carrinho.pequeno {
+  font-size: 0.85rem;
+  padding: 8px 12px;
+}
+
+.carrinho-btn {
+  position: fixed;
+  top: 20px;
+  right: 120px;
+  background-color: #810303;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+  transition: background-color 0.3s ease;
+}
+
+.carrinho-btn:hover {
+  background-color: #df0a0a;
+}
+
+.titulo-pagina {
+  font-size: 2rem;
+  margin: 30px 0 10px;
+  color: #ffffff;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+}
+
+.produto img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.info-produto {
+  padding: 15px;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #9e0808;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #530d0d;
+}
+
+.form-contato {
+  margin-top: 30px;
+  max-width: 600px;
+}
+
+.form-contato form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-contato label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-contato input,
+.form-contato textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.info-contato {
+  margin-top: 40px;
+}
+
+.info-contato h3 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.form-feedback {
+  margin-top: 30px;
+  max-width: 600px;
+}
+
+.form-feedback form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-feedback label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-feedback input,
+.form-feedback select,
+.form-feedback textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.feedbacks {
+  margin-top: 60px;
+  max-width: 700px;
+  display: flex;
+}
+
+.feedback-item {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  margin-top: 200px;
+}
+
+.feedback-item strong {
+  color: #000000;
+}
+
+.feedback-item .avaliacao {
+  margin: 5px 0;
+  color: #f1c40f;
+}
+  .descricao-feedbacks {
+  margin-top: 70px;
+  margin-bottom: 20px;
+  color: #666;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.feedback-item p {
+  margin: 10px 0 0 0;
+  color: #000000;
+}
+@media (max-width: 768px) {
+  .produto {
+    width: calc(50% - 20px); /* 2 por linha em telas menores */
+  }
+}
+
+.btn-feedback {
+  display: inline-block;
+  padding: 4px 8px;
+  margin: 0 2px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #fff;
+  background: #444;
+  transition: background 0.2s;
+  vertical-align: middle;
+}
+
+.btn-feedback.editar {
+  background: #2980d9;
+}
+.btn-feedback.editar:hover {
+  background: #1761a0;
+}
+
+.btn-feedback.remover {
+  background: #e50914;
+}
+.btn-feedback.remover:hover {
+  background: #b0060f;
+}
+
+/* Layout para tela de edição de feedback */
+.editar_feedback-container {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #1c1c1c;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #e50914;
+}
+
+.editar_feedback-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.editar_feedback-container textarea,
+.editar_feedback-container select {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.editar_feedback-container button {
+  background: #2980d9;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.editar_feedback-container button:hover {
+  background: #1761a0;
+}
